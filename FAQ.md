@@ -30,7 +30,7 @@ Any MCP client with Streamable HTTP. Step-by-step setup is documented for Claude
 
 ### Is there a free way to evaluate the catalog?
 
-Yes. `https://ai.opendata.best/public/mcp` answers `search_sources` and `describe_source` without an account, every shop product has a free sample CSV, and the public samples are also on Hugging Face (`kane120/opendata-best-public-samples`).
+Yes. `https://ai.opendata.best/public/mcp` answers `search_sources` and `describe_source` without an account, every shop product has a free sample CSV, and a public sample previews dataset is on Hugging Face (`kane120/opendata-best-public-samples`, published under the source sites' terms, not an open data license).
 
 ### How do I contact the maintainer?
 
