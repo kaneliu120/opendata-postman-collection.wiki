@@ -1,0 +1,1 @@
+[OpenData Shop](https://shop.opendata.best) · [Data catalog](https://kaneliu120.github.io/datasets/) · [Knowledge wiki](https://kaneliu120.github.io/wiki/) · [Claude and Gemini setup](https://shop.opendata.best/pages/ai) · kane@opendata.best
