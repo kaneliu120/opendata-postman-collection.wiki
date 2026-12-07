@@ -1,6 +1,6 @@
 # Dataset catalog and shop
 
-[OpenData Shop](https://shop.opendata.best) sells 124 ready-made CSV/Excel datasets in 10 collections; with 3 data-quality and web tools they form the 11 categories below. Every source also has a specification page with all inputs, output fields, a sample preview, pricing and FAQ, and a free sample CSV.
+[OpenData Shop](https://shop.opendata.best) sells ready-made CSV/Excel datasets in 10 collections ([live catalog](https://shop.opendata.best/collections/all)); with 3 data-quality and web tools they form the 11 categories below. Every source also has a specification page with all inputs, output fields, a sample preview, pricing and FAQ, and a free sample CSV.
 
 Shop pricing: the first 1,000 rows cost $5.00 per 1,000 and additional rows $3.00 per 1,000, with a $1.00 minimum; the product page shows the exact price before you pay. If fewer rows are delivered than you paid for, the amount for the missing rows is credited to your account balance ([refund policy](https://shop.opendata.best/pages/refund)).
 

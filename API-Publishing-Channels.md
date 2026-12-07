@@ -2,18 +2,18 @@
 
 Every OpenData Best Actor and Worker is published on [Apify Store](https://apify.com/lentic_clockss); most are also published as APIs on the channels below. Each channel bills per delivered row.
 
-**127** public Actors and Workers on Apify Store (124 with an OpenData Shop dataset plus `email-risk-validator`, `phone-number-intelligence` and `stealth-web`) · **112** RapidAPI APIs · **40** API.market APIs · **114** MCP sources · **99** x402 sources · **92** APIHub gateways · **5** npm packages
+Public Actors and Workers on [Apify Store](https://apify.com/lentic_clockss) (most with an [OpenData Shop](https://shop.opendata.best/collections/all) dataset, plus `email-risk-validator`, `phone-number-intelligence` and `stealth-web`) · RapidAPI APIs · [API.market APIs](https://api.market/store/opendata-best) · [MCP sources](https://ai.opendata.best/packs) · [x402 sources](https://x402.opendata.best/.well-known/x402) · APIHub gateways · npm packages. The linked pages show the current lists; the tables below were checked on 2026-11-30
 
 | # | Channel | Coverage | Main page | Link for one Actor / Worker |
 |---|---|---|---|---|
-| 1 | OpenData Shop (CSV / Excel) | 124 datasets from 124 sources | [shop.opendata.best](https://shop.opendata.best) | `https://shop.opendata.best/products/<handle>` + free sample `/samples/<handle>.csv` |
-| 2 | Apify Store | 127 public Actors and Workers | [apify.com/lentic_clockss](https://apify.com/lentic_clockss) | `https://apify.com/lentic_clockss/<actorName>` |
-| 3 | RapidAPI | 112 APIs in 10 teams | see [RapidAPI teams](#rapidapi-teams) | `https://rapidapi.com/<team>/api/<api>` |
-| 4 | API.market | 40 APIs, each with an MCP address | [api.market/store/opendata-best](https://api.market/store/opendata-best) | `https://api.market/store/opendata-best/<productSlug>`; MCP `https://api.market/api/mcp/opendata-best/<productSlug>` |
-| 5 | AI MCP (ai.opendata.best) | 114 sources | [ai.opendata.best](https://ai.opendata.best/) · unified endpoint `https://ai.opendata.best/mcp` | OpenAPI `https://ai.opendata.best/s/<slug>/openapi.json`; MCP endpoint `https://ai.opendata.best/s/<slug>/mcp` |
-| 6 | x402 pay-per-call (USDC on Base) | 99 sources | [x402 discovery](https://x402.opendata.best/.well-known/x402) | OpenAPI `https://x402.opendata.best/s/<slug>/openapi.json`; call `https://x402.opendata.best/s/<slug>/v1/<endpoint>` |
-| 7 | APIHub gateway | 92 sources | listed per source below | `<hubUrl>/openapi.json` (host taken from the channel config, for example `https://ah-agoda-com.opendata.best/s/agoda-com/openapi.json`) |
-| 8 | npm packages, GitHub Pages wiki and specs | 5 npm packages, 127 Actor wiki pages, 127 specification pages | [kaneliu120.github.io/wiki](https://kaneliu120.github.io/wiki/) · [Actor directory](https://kaneliu120.github.io/wiki/apify-actors/) | `https://kaneliu120.github.io/wiki/actors/<slug>/` and `https://kaneliu120.github.io/datasets/<slug>/` |
+| 1 | OpenData Shop (CSV / Excel) | [Live catalog](https://shop.opendata.best/collections/all) | [shop.opendata.best](https://shop.opendata.best) | `https://shop.opendata.best/products/<handle>` + free sample `/samples/<handle>.csv` |
+| 2 | Apify Store | [Live list](https://apify.com/lentic_clockss) | [apify.com/lentic_clockss](https://apify.com/lentic_clockss) | `https://apify.com/lentic_clockss/<actorName>` |
+| 3 | RapidAPI | APIs grouped by publisher team | see [RapidAPI teams](#rapidapi-teams) | `https://rapidapi.com/<team>/api/<api>` |
+| 4 | API.market | [Live store](https://api.market/store/opendata-best), each API with an MCP address | [api.market/store/opendata-best](https://api.market/store/opendata-best) | `https://api.market/store/opendata-best/<productSlug>`; MCP `https://api.market/api/mcp/opendata-best/<productSlug>` |
+| 5 | AI MCP (ai.opendata.best) | [Live list](https://ai.opendata.best/packs) | [ai.opendata.best](https://ai.opendata.best/) · unified endpoint `https://ai.opendata.best/mcp` | OpenAPI `https://ai.opendata.best/s/<slug>/openapi.json`; MCP endpoint `https://ai.opendata.best/s/<slug>/mcp` |
+| 6 | x402 pay-per-call (USDC on Base) | [Live list](https://x402.opendata.best/.well-known/x402) | [x402 discovery](https://x402.opendata.best/.well-known/x402) | OpenAPI `https://x402.opendata.best/s/<slug>/openapi.json`; call `https://x402.opendata.best/s/<slug>/v1/<endpoint>` |
+| 7 | APIHub gateway | One gateway per source | listed per source below | `<hubUrl>/openapi.json` (host taken from the channel config, for example `https://ah-agoda-com.opendata.best/s/agoda-com/openapi.json`) |
+| 8 | npm packages, GitHub Pages wiki and specs | npm packages, one wiki page and one specification page per Actor | [kaneliu120.github.io/wiki](https://kaneliu120.github.io/wiki/) · [Actor directory](https://kaneliu120.github.io/wiki/apify-actors/) | `https://kaneliu120.github.io/wiki/actors/<slug>/` and `https://kaneliu120.github.io/datasets/<slug>/` |
 
 ## How endpoints are formed
 
@@ -23,7 +23,7 @@ Every OpenData Best Actor and Worker is published on [Apify Store](https://apify
 - **APIHub.** Gateway hosts come from the channel configuration and are not always `ah-<slug>`; for example `apps-apple-com` uses `apihub.opendata.best`, `upwork-com` uses `ah-upwork.opendata.best` and `us-permits-licenses` uses `ah-permits.opendata.best`.
 - **Billing.** Every channel bills per delivered row (one row = one entity). Zero-row results, failures and timeouts are not charged.
 
-## RapidAPI (112 APIs in 10 teams)
+## RapidAPI
 
 ### kaneliu10 (20)
 
@@ -187,7 +187,7 @@ Every OpenData Best Actor and Worker is published on [Apify Store](https://apify
 | **Google Maps US Places and Reviews Data** (`google-maps-scraper`) | [Google Maps US Places and Reviews Data](https://rapidapi.com/opendata-best-developer-ai-and-web-data/api/google-maps-us-places-and-reviews-data) |
 | **Hugging Face Models Datasets and Spaces Data** (`huggingface-co`) | [Hugging Face Models Datasets and Spaces Data](https://rapidapi.com/opendata-best-developer-ai-and-web-data/api/hugging-face-models-datasets-and-spaces-data) |
 
-## API.market (40 APIs)
+## API.market
 
 Store: [api.market/store/opendata-best](https://api.market/store/opendata-best)
 
@@ -234,7 +234,7 @@ Store: [api.market/store/opendata-best](https://api.market/store/opendata-best)
 | **Wolt Restaurants Stores and Menus** (`wolt-com`) | [wolt-restaurants](https://api.market/store/opendata-best/wolt-restaurants) | `https://api.market/api/mcp/opendata-best/wolt-restaurants` |
 | **Xometry Manufacturing Capabilities and Materials** (`xometry-com`) | [xometry-manufacturing](https://api.market/store/opendata-best/xometry-manufacturing) | `https://api.market/api/mcp/opendata-best/xometry-manufacturing` |
 
-## AI MCP (114 sources)
+## AI MCP
 
 Unified endpoint `https://ai.opendata.best/mcp` (OAuth or `odk_` API key, wallet billing). Per-source endpoints below are for MCP clients; the OpenAPI document describes each source's endpoints.
 
@@ -355,7 +355,7 @@ Unified endpoint `https://ai.opendata.best/mcp` (OAuth or `odk_` API key, wallet
 | **Zoopla UK Listings Sold Prices and Agents** (`zoopla-co-uk`) | [openapi.json](https://ai.opendata.best/s/zoopla-co-uk/openapi.json) | `https://ai.opendata.best/s/zoopla-co-uk/mcp` |
 | **Zumper US Rentals and Property Listings** (`zumper-com`) | [openapi.json](https://ai.opendata.best/s/zumper-com/openapi.json) | `https://ai.opendata.best/s/zumper-com/mcp` |
 
-## x402 (99 sources)
+## x402
 
 Discovery: [x402.opendata.best/.well-known/x402](https://x402.opendata.best/.well-known/x402). No account; each call settles in USDC on Base.
 
@@ -461,7 +461,7 @@ Discovery: [x402.opendata.best/.well-known/x402](https://x402.opendata.best/.wel
 | **Zoopla UK Listings Sold Prices and Agents** (`zoopla-co-uk`) | [openapi.json](https://x402.opendata.best/s/zoopla-co-uk/openapi.json) | `https://x402.opendata.best/s/zoopla-co-uk/v1/search` |
 | **Zumper US Rentals and Property Listings** (`zumper-com`) | [openapi.json](https://x402.opendata.best/s/zumper-com/openapi.json) | `https://x402.opendata.best/s/zumper-com/v1/search` |
 
-## APIHub (92 gateways)
+## APIHub
 
 | Actor / Worker | Gateway OpenAPI |
 |---|---|

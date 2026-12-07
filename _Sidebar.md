@@ -3,7 +3,7 @@
 - [Dataset catalog and shop](Dataset-Catalog-and-Shop)
 - [FAQ](FAQ)
 
-**Actors and channels (127)**
+**Actors and channels**
 - [All Apify Actors and Workers](All-Apify-Actors-and-Workers)
 - [API publishing channels](API-Publishing-Channels)
 - [Apify Store](https://apify.com/lentic_clockss)

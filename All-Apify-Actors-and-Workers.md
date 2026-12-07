@@ -1,8 +1,8 @@
-# All 127 Apify Actors and Workers
+# All Apify Actors and Workers
 
-OpenData Best publishes 127 public Actors and Workers on [Apify Store](https://apify.com/lentic_clockss): 124 also sold as ready-made spreadsheets on [OpenData Shop](https://shop.opendata.best), plus three tools that run on Apify only (`email-risk-validator`, `phone-number-intelligence`, `stealth-web`). This page lists every one of them with a link for every channel it is published on.
+OpenData Best publishes public Actors and Workers on [Apify Store](https://apify.com/lentic_clockss), where the publisher page always shows the current list. Most are also sold as ready-made spreadsheets on [OpenData Shop](https://shop.opendata.best), plus three tools that run on Apify only (`email-risk-validator`, `phone-number-intelligence`, `stealth-web`). This page lists the ones checked on 2026-11-30, with a link for every channel each one is published on.
 
-**127** public Actors and Workers on Apify Store (124 with an OpenData Shop dataset plus `email-risk-validator`, `phone-number-intelligence` and `stealth-web`) · **112** RapidAPI APIs · **40** API.market APIs · **114** MCP sources · **99** x402 sources · **92** APIHub gateways · **5** npm packages
+Public Actors and Workers on [Apify Store](https://apify.com/lentic_clockss) (most with an [OpenData Shop](https://shop.opendata.best/collections/all) dataset, plus `email-risk-validator`, `phone-number-intelligence` and `stealth-web`) · RapidAPI APIs · [API.market APIs](https://api.market/store/opendata-best) · [MCP sources](https://ai.opendata.best/packs) · [x402 sources](https://x402.opendata.best/.well-known/x402) · APIHub gateways · npm packages. The linked pages show the current lists; the tables below were checked on 2026-11-30
 
 Channel details, endpoint formats and per-channel lists: [API publishing channels](API-Publishing-Channels). Each Actor also has a page in the [GitHub Pages wiki](https://kaneliu120.github.io/wiki/apify-actors/) and a specification page under [kaneliu120.github.io/datasets](https://kaneliu120.github.io/datasets/).
 
