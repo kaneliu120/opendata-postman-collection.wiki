@@ -1,6 +1,6 @@
 # API publishing channels
 
-Every OpenData Best Actor and Worker is published on [Apify Store](https://apify.com/lentic_clockss); most are also published as APIs on the channels below. Each channel bills per delivered row.
+Every OpenData Shop Actor and Worker is published on [Apify Store](https://apify.com/lentic_clockss); most are also published as APIs on the channels below. Each channel bills per delivered row.
 
 Public Actors and Workers on [Apify Store](https://apify.com/lentic_clockss) (most with an [OpenData Shop](https://shop.opendata.best/collections/all) dataset, plus `email-risk-validator`, `phone-number-intelligence` and `stealth-web`) · RapidAPI APIs · [API.market APIs](https://api.market/store/opendata-best) · [MCP sources](https://ai.opendata.best/packs) · [x402 sources](https://x402.opendata.best/.well-known/x402) · APIHub gateways · npm packages. The linked pages show the current lists; the tables below were checked on 2026-11-30
 

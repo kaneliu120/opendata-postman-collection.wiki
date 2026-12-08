@@ -1,6 +1,6 @@
 # All Apify Actors and Workers
 
-OpenData Best publishes public Actors and Workers on [Apify Store](https://apify.com/lentic_clockss), where the publisher page always shows the current list. Most are also sold as ready-made spreadsheets on [OpenData Shop](https://shop.opendata.best), plus three tools that run on Apify only (`email-risk-validator`, `phone-number-intelligence`, `stealth-web`). This page lists the ones checked on 2026-11-30, with a link for every channel each one is published on.
+OpenData Shop publishes public Actors and Workers on [Apify Store](https://apify.com/lentic_clockss), where the publisher page always shows the current list. Most are also sold as ready-made spreadsheets on [OpenData Shop](https://shop.opendata.best), plus three tools that run on Apify only (`email-risk-validator`, `phone-number-intelligence`, `stealth-web`). This page lists the ones checked on 2026-11-30, with a link for every channel each one is published on.
 
 Public Actors and Workers on [Apify Store](https://apify.com/lentic_clockss) (most with an [OpenData Shop](https://shop.opendata.best/collections/all) dataset, plus `email-risk-validator`, `phone-number-intelligence` and `stealth-web`) · RapidAPI APIs · [API.market APIs](https://api.market/store/opendata-best) · [MCP sources](https://ai.opendata.best/packs) · [x402 sources](https://x402.opendata.best/.well-known/x402) · APIHub gateways · npm packages. The linked pages show the current lists; the tables below were checked on 2026-11-30
 
